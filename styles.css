@@ -1,0 +1,20 @@
+
+@font-face {
+   font-family: "MyFont";
+   src: url(./static/Roboto_SemiCondensed-SemiBoldItalic.ttf);
+}
+
+
+
+
+
+
+body {
+   color: rebeccapurple;
+    font-family: "Playwrite GB J Guides", cursive;
+  font-weight: 400;
+  font-style: italic;
+  
+}
+
+ 
